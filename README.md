@@ -102,6 +102,7 @@ This is a curated list of AI-powered developer tools. These tools leverage AI to
 
 - [Memex](https://memex.tech/) — Build anything in any stack, with just natural language, on your desktop.
 - [Pieces](https://pieces.app/) — AI-enabled desktop application and browser extension designed to assist developers in enhancing productivity.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Shell assistants
 
